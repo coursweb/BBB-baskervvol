@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb" format="2">
+  <advance width="216"/>
+  <anchor x="215" y="440" name="_top"/>
+  <anchor x="251" y="652" name="top"/>
+  <outline>
+  </outline>
+</glyph>

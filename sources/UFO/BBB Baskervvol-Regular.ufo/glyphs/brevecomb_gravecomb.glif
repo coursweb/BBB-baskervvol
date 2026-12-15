@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_gravecomb" format="2">
+  <advance width="299"/>
+  <anchor x="151" y="436" name="_top"/>
+  <anchor x="151" y="998" name="top"/>
+  <outline>
+    <component base="brevecomb"/>
+    <component base="gravecomb" xScale="0.9" yScale="0.9" xOffset="45" yOffset="223" identifier="7A8B1209"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>7A8B1209</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="r_s_e.ss01" format="2">
+  <advance width="1117"/>
+  <outline>
+    <component base="s_e.ss01" xOffset="292" identifier="980ACF76"/>
+    <contour>
+      <point x="28" y="7" type="line"/>
+      <point x="151" y="10" type="line"/>
+      <point x="274" y="7" type="line"/>
+      <point x="274" y="30" type="line"/>
+      <point x="258" y="32" type="line" smooth="yes"/>
+      <point x="200" y="39"/>
+      <point x="186" y="37"/>
+      <point x="186" y="120" type="curve"/>
+      <point x="175" y="148" type="line"/>
+      <point x="186" y="448" type="line"/>
+      <point x="131" y="440"/>
+      <point x="83" y="436"/>
+      <point x="28" y="436" type="curve"/>
+      <point x="28" y="413" type="line"/>
+      <point x="82" y="413"/>
+      <point x="116" y="407"/>
+      <point x="116" y="329" type="curve" smooth="yes"/>
+      <point x="116" y="131" type="line" smooth="yes"/>
+      <point x="116" y="41"/>
+      <point x="102" y="39"/>
+      <point x="44" y="32" type="curve" smooth="yes"/>
+      <point x="28" y="30" type="line"/>
+    </contour>
+    <contour>
+      <point x="182" y="101" type="line"/>
+      <point x="243" y="289"/>
+      <point x="363" y="432"/>
+      <point x="486" y="432" type="curve"/>
+      <point x="487" y="454" type="line"/>
+      <point x="347" y="454"/>
+      <point x="221" y="301"/>
+      <point x="158" y="109" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>r</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>e</string>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,0.5</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>980ACF76</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t_t" format="2">
+  <advance width="576"/>
+  <unicode hex="F4970"/>
+  <outline>
+    <contour>
+      <point x="102" y="-14" type="curve" smooth="yes"/>
+      <point x="167" y="-14"/>
+      <point x="210" y="31"/>
+      <point x="235" y="72" type="curve"/>
+      <point x="217" y="84" type="line"/>
+      <point x="200" y="55"/>
+      <point x="169" y="19"/>
+      <point x="139" y="19" type="curve" smooth="yes"/>
+      <point x="106" y="19"/>
+      <point x="114" y="56"/>
+      <point x="123" y="82" type="curve" smooth="yes"/>
+      <point x="251" y="440" type="line"/>
+      <point x="184" y="440" type="line"/>
+      <point x="62" y="110" type="line" smooth="yes"/>
+      <point x="40" y="51"/>
+      <point x="34" y="-14"/>
+    </contour>
+    <contour>
+      <point x="79" y="330" type="line"/>
+      <point x="425" y="330" type="line"/>
+      <point x="433" y="354" type="line"/>
+      <point x="87" y="354" type="line"/>
+    </contour>
+    <component base="t" xOffset="268"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>t</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

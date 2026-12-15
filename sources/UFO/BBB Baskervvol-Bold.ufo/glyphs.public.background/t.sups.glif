@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sups" format="2">
+  <advance width="324"/>
+  <outline>
+    <contour>
+      <point x="387" y="115" type="move"/>
+      <point x="353" y="128" type="line"/>
+    </contour>
+  </outline>
+</glyph>

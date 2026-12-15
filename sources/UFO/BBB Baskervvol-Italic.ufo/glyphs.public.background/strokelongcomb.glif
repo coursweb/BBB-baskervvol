@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokelongcomb" format="2">
+  <advance width="842"/>
+  <anchor x="536" y="537" name="_center"/>
+  <outline>
+    <contour>
+      <point x="155" y="522" type="line"/>
+      <point x="907" y="522" type="line"/>
+      <point x="917" y="551" type="line"/>
+      <point x="165" y="551" type="line"/>
+    </contour>
+  </outline>
+</glyph>

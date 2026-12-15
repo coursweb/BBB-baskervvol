@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_acutecomb" format="2">
+  <advance width="299"/>
+  <anchor x="151" y="436" name="_top"/>
+  <anchor x="151" y="998" name="top"/>
+  <outline>
+    <component base="brevecomb"/>
+    <component base="acutecomb" xScale="0.9" yScale="0.9" xOffset="65" yOffset="223" identifier="1DE61DAC"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>1DE61DAC</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="S_C_E" format="2">
+  <advance width="1412"/>
+  <unicode hex="F4620"/>
+  <outline>
+    <contour>
+      <point x="1084" y="710" type="line"/>
+      <point x="1082" y="701"/>
+      <point x="1077" y="689"/>
+      <point x="1073" y="682" type="curve"/>
+      <point x="1087" y="685" type="line"/>
+      <point x="1259" y="685" type="line" smooth="yes"/>
+      <point x="1355" y="685"/>
+      <point x="1386" y="616"/>
+      <point x="1389" y="527" type="curve"/>
+      <point x="1415" y="527" type="line"/>
+      <point x="1412" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="1170" y="226" type="curve"/>
+      <point x="1196" y="226" type="line"/>
+      <point x="1237" y="371" type="line"/>
+      <point x="1286" y="508" type="line"/>
+      <point x="1260" y="508" type="line"/>
+      <point x="1220" y="399"/>
+      <point x="1194" y="388"/>
+      <point x="1151" y="388" type="curve" smooth="yes"/>
+      <point x="776" y="388" type="line"/>
+      <point x="768" y="362" type="line"/>
+      <point x="1143" y="362" type="line" smooth="yes"/>
+      <point x="1208" y="362"/>
+      <point x="1187" y="278"/>
+    </contour>
+    <contour>
+      <point x="885" y="24" type="line"/>
+      <point x="875" y="0" type="line"/>
+      <point x="1319" y="0" type="line"/>
+      <point x="1341" y="74" type="line"/>
+      <point x="1386" y="210" type="line"/>
+      <point x="1360" y="210" type="line"/>
+      <point x="1312" y="90"/>
+      <point x="1265" y="25"/>
+      <point x="1150" y="25" type="curve" smooth="yes"/>
+    </contour>
+    <component base="S_C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>S</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>E</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

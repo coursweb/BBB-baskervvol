@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one" format="2">
+  <advance width="361"/>
+  <outline>
+    <contour>
+      <point x="123" y="-3" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="369" y="-3" type="line"/>
+      <point x="369" y="20" type="line"/>
+      <point x="353" y="22" type="line" smooth="yes"/>
+      <point x="295" y="29"/>
+      <point x="281" y="31"/>
+      <point x="281" y="121" type="curve" smooth="yes"/>
+      <point x="281" y="475" type="line"/>
+      <point x="265" y="467"/>
+      <point x="241" y="461"/>
+      <point x="215" y="456" type="curve"/>
+      <point x="187" y="452"/>
+      <point x="156" y="449"/>
+      <point x="127" y="450" type="curve"/>
+      <point x="127" y="420" type="line"/>
+      <point x="181" y="421"/>
+      <point x="211" y="412"/>
+      <point x="211" y="337" type="curve" smooth="yes"/>
+      <point x="211" y="121" type="line" smooth="yes"/>
+      <point x="211" y="31"/>
+      <point x="197" y="29"/>
+      <point x="139" y="22" type="curve" smooth="yes"/>
+      <point x="123" y="20" type="line"/>
+    </contour>
+  </outline>
+</glyph>

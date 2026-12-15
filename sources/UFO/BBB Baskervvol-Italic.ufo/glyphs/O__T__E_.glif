@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O_T_E" format="2">
+  <advance width="1882"/>
+  <unicode hex="F3850"/>
+  <outline>
+    <contour>
+      <point x="1397" y="474" type="curve"/>
+      <point x="1422" y="474" type="line"/>
+      <point x="1411" y="632" type="line"/>
+      <point x="1413" y="710" type="line"/>
+      <point x="1107" y="710" type="line"/>
+      <point x="1146" y="688" type="line"/>
+      <point x="1272" y="685" type="line" smooth="yes"/>
+      <point x="1351" y="683"/>
+      <point x="1386" y="606"/>
+    </contour>
+    <contour>
+      <point x="1640" y="226" type="curve"/>
+      <point x="1666" y="226" type="line"/>
+      <point x="1707" y="371" type="line"/>
+      <point x="1756" y="508" type="line"/>
+      <point x="1730" y="508" type="line"/>
+      <point x="1690" y="399"/>
+      <point x="1664" y="388"/>
+      <point x="1621" y="388" type="curve" smooth="yes"/>
+      <point x="1448" y="388" type="line"/>
+      <point x="1440" y="362" type="line"/>
+      <point x="1613" y="362" type="line" smooth="yes"/>
+      <point x="1678" y="362"/>
+      <point x="1657" y="278"/>
+    </contour>
+    <contour>
+      <point x="1509" y="710" type="line"/>
+      <point x="1508" y="685" type="line"/>
+      <point x="1729" y="685" type="line" smooth="yes"/>
+      <point x="1825" y="685"/>
+      <point x="1856" y="616"/>
+      <point x="1859" y="527" type="curve"/>
+      <point x="1885" y="527" type="line"/>
+      <point x="1882" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="1480" y="388" type="line"/>
+      <point x="1400" y="388" type="line"/>
+      <point x="1300" y="81" type="line" smooth="yes"/>
+      <point x="1287" y="40"/>
+      <point x="1265" y="31"/>
+      <point x="1193" y="24" type="curve" smooth="yes"/>
+      <point x="1172" y="22" type="line"/>
+      <point x="1164" y="-3" type="line"/>
+      <point x="1313" y="0" type="line"/>
+      <point x="1789" y="0" type="line"/>
+      <point x="1811" y="74" type="line"/>
+      <point x="1856" y="210" type="line"/>
+      <point x="1830" y="210" type="line"/>
+      <point x="1782" y="90"/>
+      <point x="1735" y="26"/>
+      <point x="1620" y="25" type="curve" smooth="yes"/>
+      <point x="1482" y="24" type="line" smooth="yes"/>
+      <point x="1385" y="23"/>
+      <point x="1377" y="73"/>
+      <point x="1407" y="165" type="curve" smooth="yes"/>
+    </contour>
+    <component base="O_T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>E</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_tildecomb.case" format="2">
+  <advance width="279"/>
+  <anchor x="313" y="710" name="_top"/>
+  <anchor x="215" y="803" name="top"/>
+  <outline>
+    <component base="brevecomb.case"/>
+    <component base="tildecomb.case" xScale="0.85" yScale="0.9" xOffset="59" yOffset="219" identifier="A421D6CC"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>A421D6CC</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

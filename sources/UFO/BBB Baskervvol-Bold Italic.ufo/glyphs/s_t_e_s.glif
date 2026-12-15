@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s_t_e_s" format="2">
+  <advance width="1569"/>
+  <unicode hex="F4930"/>
+  <outline>
+    <contour>
+      <point x="743" y="446" type="line"/>
+      <point x="743" y="406" type="line"/>
+      <point x="855" y="406" type="line"/>
+      <point x="855" y="446" type="line"/>
+    </contour>
+    <component base="s_t"/>
+    <component base="e_s" xOffset="800" yOffset="166"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>s</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>s</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

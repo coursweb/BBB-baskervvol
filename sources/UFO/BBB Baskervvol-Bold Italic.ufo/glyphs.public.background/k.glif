@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="k" format="2">
+  <advance width="574"/>
+  <anchor x="168" y="0" name="bottom"/>
+  <anchor x="328" y="440" name="top"/>
+  <outline>
+    <contour>
+      <point x="408" y="-14" type="move"/>
+      <point x="480" y="-14"/>
+      <point x="536" y="22"/>
+      <point x="568" y="93" type="curve"/>
+      <point x="540" y="111" type="line"/>
+      <point x="517" y="64"/>
+      <point x="497" y="45"/>
+      <point x="482" y="45" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

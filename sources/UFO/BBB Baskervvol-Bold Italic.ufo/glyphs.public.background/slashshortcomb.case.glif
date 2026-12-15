@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshortcomb.case" format="2">
+  <advance width="332"/>
+  <anchor x="244" y="433" name="_center"/>
+  <outline>
+    <contour>
+      <point x="75" y="340" type="line"/>
+      <point x="433" y="501" type="line"/>
+      <point x="418" y="528" type="line"/>
+      <point x="57" y="368" type="line"/>
+    </contour>
+  </outline>
+</glyph>

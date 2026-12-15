@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="X_C_E" format="2">
+  <advance width="1447"/>
+  <unicode hex="F5620"/>
+  <outline>
+    <component base="X_C"/>
+    <contour>
+      <point x="742" y="388" type="line"/>
+      <point x="742" y="360" type="line"/>
+      <point x="1141" y="360" type="line" smooth="yes"/>
+      <point x="1187" y="360"/>
+      <point x="1212" y="323"/>
+      <point x="1212" y="226" type="curve"/>
+      <point x="1237" y="226" type="line"/>
+      <point x="1234" y="374" type="line"/>
+      <point x="1237" y="508" type="line"/>
+      <point x="1212" y="508" type="line"/>
+      <point x="1207" y="409"/>
+      <point x="1180" y="388"/>
+      <point x="1141" y="388" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="955" y="710" type="line"/>
+      <point x="955" y="681" type="line"/>
+      <point x="1161" y="681" type="line" smooth="yes"/>
+      <point x="1309" y="681"/>
+      <point x="1341" y="667"/>
+      <point x="1360" y="546" type="curve"/>
+      <point x="1384" y="546" type="line"/>
+      <point x="1376" y="638" type="line"/>
+      <point x="1374" y="713" type="line"/>
+      <point x="1249" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="953" y="28" type="line"/>
+      <point x="953" y="0" type="line"/>
+      <point x="1397" y="0" type="line"/>
+      <point x="1400" y="90" type="line"/>
+      <point x="1407" y="210" type="line"/>
+      <point x="1382" y="210" type="line"/>
+      <point x="1369" y="55"/>
+      <point x="1337" y="28"/>
+      <point x="1221" y="28" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>X</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>E</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,0.5</string>
+    </dict>
+  </lib>
+</glyph>

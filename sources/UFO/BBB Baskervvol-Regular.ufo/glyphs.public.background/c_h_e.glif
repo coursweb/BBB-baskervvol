@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="c_h_e" format="2">
+  <advance width="1044"/>
+  <outline>
+    <contour>
+      <point x="723" y="109" type="move"/>
+      <point x="723" y="217" type="line" smooth="yes"/>
+      <point x="723" y="227"/>
+      <point x="723" y="236"/>
+      <point x="724" y="245" type="curve"/>
+      <point x="1026" y="245" type="line"/>
+      <point x="1027" y="249"/>
+      <point x="1029" y="260"/>
+      <point x="1029" y="276" type="curve" smooth="yes"/>
+      <point x="1029" y="382"/>
+      <point x="967" y="454"/>
+      <point x="865" y="454" type="curve" smooth="yes"/>
+      <point x="811" y="454"/>
+      <point x="762" y="434"/>
+      <point x="723" y="400" type="curve"/>
+    </contour>
+    <contour>
+      <point x="726" y="268" type="line"/>
+      <point x="737" y="365"/>
+      <point x="783" y="429"/>
+      <point x="865" y="429" type="curve" smooth="yes"/>
+      <point x="914" y="429"/>
+      <point x="962" y="393"/>
+      <point x="962" y="335" type="curve" smooth="yes"/>
+      <point x="962" y="305"/>
+      <point x="943" y="268"/>
+      <point x="853" y="268" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

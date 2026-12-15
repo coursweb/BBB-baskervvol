@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="r_s.ss01" format="2">
+  <advance width="747"/>
+  <outline>
+    <contour>
+      <point x="195" y="105" type="move"/>
+      <point x="254" y="293"/>
+      <point x="367" y="440"/>
+      <point x="530" y="440" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s_t_e.ss01" format="2">
+  <advance width="1139"/>
+  <outline>
+    <component base="s_t.ss01"/>
+    <component base="t_e" xOffset="400" identifier="29DF18EC"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>29DF18EC</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

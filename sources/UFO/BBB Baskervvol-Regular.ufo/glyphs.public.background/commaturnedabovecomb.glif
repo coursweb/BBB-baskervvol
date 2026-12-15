@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <advance width="232"/>
+  <anchor x="105" y="436" name="_top"/>
+  <anchor x="105" y="651" name="top"/>
+  <outline>
+    <contour>
+      <point x="144" y="723" type="line"/>
+      <point x="93" y="694"/>
+      <point x="48" y="647"/>
+      <point x="48" y="590" type="curve" smooth="yes"/>
+      <point x="48" y="551"/>
+      <point x="68" y="514"/>
+      <point x="111" y="514" type="curve" smooth="yes"/>
+      <point x="140" y="514"/>
+      <point x="155" y="533"/>
+      <point x="155" y="554" type="curve" smooth="yes"/>
+      <point x="155" y="579"/>
+      <point x="139" y="597"/>
+      <point x="118" y="597" type="curve" smooth="yes"/>
+      <point x="94" y="597"/>
+      <point x="85" y="581"/>
+      <point x="85" y="568" type="curve" smooth="yes"/>
+      <point x="85" y="554"/>
+      <point x="89" y="544"/>
+      <point x="98" y="544" type="curve"/>
+      <point x="94" y="552" type="line"/>
+      <point x="86" y="537" type="line"/>
+      <point x="100" y="542" type="line"/>
+      <point x="76" y="542"/>
+      <point x="72" y="571"/>
+      <point x="72" y="590" type="curve" smooth="yes"/>
+      <point x="72" y="644"/>
+      <point x="115" y="682"/>
+      <point x="153" y="707" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O_Idieresis_N_E" format="2">
+  <advance width="1521"/>
+  <unicode hex="F3880"/>
+  <outline>
+    <contour>
+      <point x="357" y="189" type="curve" smooth="yes"/>
+      <point x="492" y="189"/>
+      <point x="642" y="249"/>
+      <point x="728" y="400" type="curve"/>
+      <point x="882" y="0" type="line"/>
+      <point x="921" y="0" type="line"/>
+      <point x="1105" y="577" type="line" smooth="yes"/>
+      <point x="1128" y="649"/>
+      <point x="1144" y="666"/>
+      <point x="1202" y="666" type="curve" smooth="yes"/>
+      <point x="1232" y="666" type="line"/>
+      <point x="1245" y="710" type="line"/>
+      <point x="1122" y="708" type="line"/>
+      <point x="990" y="713" type="line"/>
+      <point x="978" y="673" type="line"/>
+      <point x="1007" y="671" type="line" smooth="yes"/>
+      <point x="1065" y="667"/>
+      <point x="1076" y="653"/>
+      <point x="1052" y="577" type="curve" smooth="yes"/>
+      <point x="945" y="242" type="line"/>
+      <point x="804" y="558" type="line" smooth="yes"/>
+      <point x="760" y="657"/>
+      <point x="675" y="724"/>
+      <point x="514" y="724" type="curve" smooth="yes"/>
+      <point x="313" y="724"/>
+      <point x="58" y="588"/>
+      <point x="58" y="398" type="curve" smooth="yes"/>
+      <point x="58" y="285"/>
+      <point x="168" y="189"/>
+    </contour>
+    <contour>
+      <point x="373" y="239" type="curve" smooth="yes"/>
+      <point x="266" y="239"/>
+      <point x="222" y="292"/>
+      <point x="222" y="366" type="curve" smooth="yes"/>
+      <point x="222" y="498"/>
+      <point x="318" y="674"/>
+      <point x="498" y="674" type="curve" smooth="yes"/>
+      <point x="601" y="674"/>
+      <point x="643" y="621"/>
+      <point x="643" y="546" type="curve" smooth="yes"/>
+      <point x="643" y="403"/>
+      <point x="540" y="239"/>
+    </contour>
+    <contour>
+      <point x="307" y="302" type="line"/>
+      <point x="462" y="302" type="line"/>
+      <point x="502" y="427" type="line" smooth="yes"/>
+      <point x="526" y="501"/>
+      <point x="542" y="513"/>
+      <point x="560" y="519" type="curve" smooth="yes"/>
+      <point x="575" y="523" type="line"/>
+      <point x="587" y="563" type="line"/>
+      <point x="467" y="560" type="line"/>
+      <point x="351" y="563" type="line"/>
+      <point x="339" y="523" type="line"/>
+      <point x="350" y="520" type="line" smooth="yes"/>
+      <point x="366" y="516"/>
+      <point x="371" y="501"/>
+      <point x="347" y="427" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="406" y="130" type="line"/>
+      <point x="251" y="129" type="line"/>
+      <point x="245" y="113" type="line" smooth="yes"/>
+      <point x="225" y="60"/>
+      <point x="210" y="45"/>
+      <point x="156" y="40" type="curve" smooth="yes"/>
+      <point x="135" y="38" type="line"/>
+      <point x="122" y="-3" type="line"/>
+      <point x="287" y="0" type="line"/>
+      <point x="449" y="-3" type="line"/>
+      <point x="462" y="38" type="line"/>
+      <point x="439" y="40" type="line" smooth="yes"/>
+      <point x="388" y="46"/>
+      <point x="388" y="68"/>
+      <point x="399" y="106" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="1218" y="710" type="line"/>
+      <point x="1204" y="666" type="line"/>
+      <point x="1310" y="666" type="line" smooth="yes"/>
+      <point x="1426" y="666"/>
+      <point x="1481" y="615"/>
+      <point x="1481" y="508" type="curve"/>
+      <point x="1521" y="508" type="line"/>
+      <point x="1518" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="1255" y="226" type="curve"/>
+      <point x="1295" y="226" type="line"/>
+      <point x="1338" y="374" type="line"/>
+      <point x="1386" y="508" type="line"/>
+      <point x="1347" y="508" type="line"/>
+      <point x="1308" y="416"/>
+      <point x="1262" y="396"/>
+      <point x="1195" y="396" type="curve" smooth="yes"/>
+      <point x="1123" y="396" type="line"/>
+      <point x="1109" y="352" type="line"/>
+      <point x="1181" y="352" type="line" smooth="yes"/>
+      <point x="1255" y="352"/>
+      <point x="1282" y="317"/>
+    </contour>
+    <contour>
+      <point x="1006" y="44" type="line"/>
+      <point x="992" y="0" type="line"/>
+      <point x="1419" y="0" type="line"/>
+      <point x="1445" y="85" type="line"/>
+      <point x="1492" y="230" type="line"/>
+      <point x="1452" y="230" type="line"/>
+      <point x="1393" y="89"/>
+      <point x="1321" y="44"/>
+      <point x="1204" y="44" type="curve" smooth="yes"/>
+    </contour>
+    <component base="dieresiscomb.case" xOffset="138"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>O_Idieresis</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>E</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

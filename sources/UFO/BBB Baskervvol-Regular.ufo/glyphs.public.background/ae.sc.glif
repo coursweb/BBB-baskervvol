@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ae.sc" format="2">
+  <advance width="690"/>
+  <outline>
+    <contour>
+      <point x="643" y="0" type="move"/>
+      <point x="643" y="63" type="line"/>
+      <point x="650" y="144" type="line"/>
+    </contour>
+    <contour>
+      <point x="627" y="343" type="move"/>
+      <point x="621" y="411" type="line"/>
+      <point x="621" y="455" type="line"/>
+    </contour>
+  </outline>
+</glyph>

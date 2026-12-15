@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_tildecomb" format="2">
+  <advance width="310"/>
+  <anchor x="155" y="436" name="_top"/>
+  <anchor x="166" y="843" name="top"/>
+  <outline>
+    <component base="circumflexcomb" yScale="0.9" yOffset="52"/>
+    <component base="tildecomb" xScale="0.9" xOffset="-20" yOffset="185" identifier="05C1356A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>05C1356A</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

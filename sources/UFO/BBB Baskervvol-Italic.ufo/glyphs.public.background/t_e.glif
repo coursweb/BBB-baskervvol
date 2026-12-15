@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t_e" format="2">
+  <advance width="596"/>
+  <outline>
+    <contour>
+      <point x="590" y="157" type="curve"/>
+      <point x="590" y="187" type="line"/>
+      <point x="492" y="190"/>
+      <point x="442" y="280"/>
+      <point x="442" y="385" type="curve" smooth="yes"/>
+      <point x="442" y="510"/>
+      <point x="488" y="597"/>
+      <point x="584" y="597" type="curve" smooth="yes"/>
+      <point x="633" y="597"/>
+      <point x="681" y="561"/>
+      <point x="681" y="503" type="curve" smooth="yes"/>
+      <point x="681" y="473"/>
+      <point x="662" y="436"/>
+      <point x="572" y="436" type="curve" smooth="yes"/>
+      <point x="440" y="436" type="line"/>
+      <point x="438" y="413" type="line"/>
+      <point x="745" y="413" type="line"/>
+      <point x="746" y="417"/>
+      <point x="748" y="428"/>
+      <point x="748" y="444" type="curve" smooth="yes"/>
+      <point x="748" y="550"/>
+      <point x="686" y="622"/>
+      <point x="584" y="622" type="curve" smooth="yes"/>
+      <point x="462" y="622"/>
+      <point x="362" y="519"/>
+      <point x="362" y="380" type="curve" smooth="yes"/>
+      <point x="362" y="249"/>
+      <point x="449" y="157"/>
+      <point x="581" y="157" type="curve" smooth="yes"/>
+      <point x="584" y="157"/>
+      <point x="587" y="157"/>
+    </contour>
+    <contour>
+      <point x="292" y="436" type="line"/>
+      <point x="292" y="411" type="line"/>
+      <point x="443" y="411" type="line"/>
+      <point x="443" y="436" type="line"/>
+    </contour>
+    <component base="t"/>
+  </outline>
+</glyph>

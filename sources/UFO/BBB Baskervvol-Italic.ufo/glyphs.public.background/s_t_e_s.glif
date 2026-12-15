@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s_t_e_s" format="2">
+  <advance width="1338"/>
+  <outline>
+    <contour>
+      <point x="655" y="436" type="line"/>
+      <point x="655" y="411" type="line"/>
+      <point x="806" y="411" type="line"/>
+      <point x="806" y="436" type="line"/>
+    </contour>
+    <component base="s_t"/>
+    <component base="e_s" xOffset="680" yOffset="166"/>
+  </outline>
+</glyph>

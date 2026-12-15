@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_tildecomb" format="2">
+  <advance width="299"/>
+  <anchor x="151" y="436" name="_top"/>
+  <anchor x="151" y="942" name="top"/>
+  <outline>
+    <component base="brevecomb"/>
+    <component base="tildecomb" xScale="0.9" yScale="0.95" xOffset="-27" yOffset="213" identifier="74062F65"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>74062F65</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

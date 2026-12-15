@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U_L" format="2">
+  <advance width="1047"/>
+  <unicode hex="F5050"/>
+  <outline>
+    <contour>
+      <point x="599" y="22" type="line"/>
+      <point x="583" y="1" type="line"/>
+      <point x="953" y="-3" type="line"/>
+      <point x="1031" y="210" type="line"/>
+      <point x="1005" y="210" type="line"/>
+      <point x="958" y="88"/>
+      <point x="889" y="24"/>
+      <point x="774" y="23" type="curve" smooth="yes"/>
+    </contour>
+    <component base="U"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>U</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>L</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+    </dict>
+  </lib>
+</glyph>

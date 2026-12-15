@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <advance width="300"/>
+  <unicode hex="0323"/>
+  <anchor x="103" y="0" name="_bottom"/>
+  <anchor x="42" y="-187" name="bottom"/>
+  <outline>
+    <component base="dotaccentcomb" xScale="0.84" yScale="0.84" xOffset="-143" yOffset="-636"/>
+  </outline>
+</glyph>

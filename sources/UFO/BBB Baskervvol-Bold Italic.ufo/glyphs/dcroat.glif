@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="581"/>
+  <unicode hex="0111"/>
+  <outline>
+    <component base="d"/>
+    <component base="strokeshortcomb" xScale="1.2" xOffset="171" yOffset="-6" identifier="C30BFED1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>C30BFED1</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

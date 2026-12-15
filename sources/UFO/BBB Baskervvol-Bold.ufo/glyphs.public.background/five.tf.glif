@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.tf" format="2">
+  <advance width="560"/>
+  <outline>
+    <contour>
+      <point x="210" y="-11" type="curve" smooth="yes"/>
+      <point x="412" y="-11"/>
+      <point x="508" y="116"/>
+      <point x="508" y="236" type="curve" smooth="yes"/>
+      <point x="508" y="349"/>
+      <point x="431" y="456"/>
+      <point x="286" y="456" type="curve" smooth="yes"/>
+      <point x="215" y="456"/>
+      <point x="140" y="425"/>
+      <point x="117" y="369" type="curve"/>
+      <point x="129" y="359" type="line"/>
+      <point x="130" y="570" type="line"/>
+      <point x="247" y="570" type="line" smooth="yes"/>
+      <point x="360" y="570"/>
+      <point x="443" y="586"/>
+      <point x="443" y="710" type="curve" smooth="yes"/>
+      <point x="443" y="724" type="line"/>
+      <point x="413" y="724" type="line"/>
+      <point x="409" y="713"/>
+      <point x="401" y="710"/>
+      <point x="390" y="710" type="curve" smooth="yes"/>
+      <point x="82" y="710" type="line"/>
+      <point x="78" y="322" type="line"/>
+      <point x="125" y="322" type="line"/>
+      <point x="148" y="370"/>
+      <point x="196" y="402"/>
+      <point x="242" y="402" type="curve" smooth="yes"/>
+      <point x="299" y="402"/>
+      <point x="352" y="357"/>
+      <point x="352" y="238" type="curve" smooth="yes"/>
+      <point x="352" y="109"/>
+      <point x="297" y="29"/>
+      <point x="214" y="29" type="curve" smooth="yes"/>
+      <point x="163" y="29"/>
+      <point x="124" y="60"/>
+      <point x="124" y="102" type="curve" smooth="yes"/>
+      <point x="124" y="137"/>
+      <point x="149" y="145"/>
+      <point x="149" y="185" type="curve" smooth="yes"/>
+      <point x="149" y="218"/>
+      <point x="117" y="239"/>
+      <point x="84" y="239" type="curve" smooth="yes"/>
+      <point x="46" y="239"/>
+      <point x="5" y="212"/>
+      <point x="5" y="147" type="curve" smooth="yes"/>
+      <point x="5" y="61"/>
+      <point x="101" y="-11"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>RMXScaler</key>
+        <dict>
+          <key>source</key>
+          <string>five.lf</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

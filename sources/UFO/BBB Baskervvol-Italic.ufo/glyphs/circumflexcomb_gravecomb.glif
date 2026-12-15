@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_gravecomb" format="2">
+  <advance width="287"/>
+  <anchor x="225" y="440" name="_top"/>
+  <anchor x="405" y="994" name="top"/>
+  <outline>
+    <component base="circumflexcomb"/>
+    <component base="gravecomb" xScale="0.95" yScale="0.95" yxScale="0.0498" xOffset="140" yOffset="150" identifier="8AE80CD3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>8AE80CD3</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

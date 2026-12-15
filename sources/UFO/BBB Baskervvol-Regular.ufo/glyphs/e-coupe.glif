@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e-coupe" format="2">
+  <advance width="373"/>
+  <outline>
+    <contour>
+      <point x="52" y="109" type="line"/>
+      <point x="52" y="217" type="line" smooth="yes"/>
+      <point x="52" y="227"/>
+      <point x="52" y="236"/>
+      <point x="53" y="245" type="curve"/>
+      <point x="355" y="245" type="line"/>
+      <point x="356" y="249"/>
+      <point x="358" y="260"/>
+      <point x="358" y="276" type="curve" smooth="yes"/>
+      <point x="358" y="382"/>
+      <point x="296" y="454"/>
+      <point x="194" y="454" type="curve" smooth="yes"/>
+      <point x="128" y="454"/>
+      <point x="77" y="430"/>
+      <point x="20" y="369" type="curve"/>
+      <point x="29" y="109" type="line"/>
+    </contour>
+    <contour>
+      <point x="55" y="268" type="line"/>
+      <point x="66" y="365"/>
+      <point x="112" y="429"/>
+      <point x="194" y="429" type="curve" smooth="yes"/>
+      <point x="243" y="429"/>
+      <point x="291" y="393"/>
+      <point x="291" y="335" type="curve" smooth="yes"/>
+      <point x="291" y="305"/>
+      <point x="272" y="268"/>
+      <point x="182" y="268" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

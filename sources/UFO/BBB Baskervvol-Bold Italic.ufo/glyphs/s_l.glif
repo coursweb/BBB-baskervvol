@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s_l" format="2">
+  <advance width="428"/>
+  <unicode hex="F4760"/>
+  <outline>
+    <contour>
+      <point x="234" y="506" type="line"/>
+      <point x="283" y="513"/>
+      <point x="330" y="510"/>
+      <point x="377" y="497" type="curve"/>
+      <point x="448" y="713" type="line"/>
+      <point x="218" y="710" type="line"/>
+      <point x="207" y="676" type="line"/>
+      <point x="228" y="676" type="line" smooth="yes"/>
+      <point x="282" y="676"/>
+      <point x="282" y="652"/>
+      <point x="266" y="604" type="curve" smooth="yes"/>
+    </contour>
+    <component base="s" identifier="B5AA73B6"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+      <string>s</string>
+      <key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+      <string>s</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,0.5</string>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>B5AA73B6</key>
+        <dict>
+          <key>com.schriftgestaltung.alignment</key>
+          <integer>-1</integer>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

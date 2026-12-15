@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="florin.tf" format="2">
+  <advance width="560"/>
+  <outline>
+    <contour>
+      <point x="-33" y="-294" type="curve" smooth="yes"/>
+      <point x="92" y="-294"/>
+      <point x="175" y="-251"/>
+      <point x="219" y="-117" type="curve" smooth="yes"/>
+      <point x="432" y="533" type="line" smooth="yes"/>
+      <point x="462" y="624"/>
+      <point x="483" y="688"/>
+      <point x="518" y="688" type="curve" smooth="yes"/>
+      <point x="543" y="688"/>
+      <point x="541" y="663"/>
+      <point x="541" y="633" type="curve" smooth="yes"/>
+      <point x="541" y="597"/>
+      <point x="545" y="560"/>
+      <point x="604" y="560" type="curve" smooth="yes"/>
+      <point x="658" y="560"/>
+      <point x="688" y="592"/>
+      <point x="688" y="631" type="curve" smooth="yes"/>
+      <point x="688" y="680"/>
+      <point x="655" y="724"/>
+      <point x="543" y="724" type="curve" smooth="yes"/>
+      <point x="415" y="724"/>
+      <point x="334" y="678"/>
+      <point x="291" y="547" type="curve" smooth="yes"/>
+      <point x="78" y="-103" type="line" smooth="yes"/>
+      <point x="50" y="-189"/>
+      <point x="28" y="-258"/>
+      <point x="-8" y="-258" type="curve" smooth="yes"/>
+      <point x="-64" y="-258"/>
+      <point x="15" y="-130"/>
+      <point x="-94" y="-130" type="curve" smooth="yes"/>
+      <point x="-148" y="-130"/>
+      <point x="-178" y="-162"/>
+      <point x="-178" y="-201" type="curve" smooth="yes"/>
+      <point x="-178" y="-254"/>
+      <point x="-128" y="-294"/>
+    </contour>
+    <contour>
+      <point x="144" y="406" type="line"/>
+      <point x="529" y="406" type="line"/>
+      <point x="542" y="446" type="line"/>
+      <point x="157" y="446" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>monoWidth</key>
+        <integer>560</integer>
+      </dict>
+      <key>com.schriftgestaltung.glyph.userData</key>
+      <dict>
+        <key>RMXScaler</key>
+        <dict>
+          <key>source</key>
+          <string>florin</string>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
